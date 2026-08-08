@@ -1,0 +1,41 @@
+.style
+*{box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+body{display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+background-color: gainsboro;}
+
+/* eaxectly 10 columns(left 30px+8boxes+right 30px)*/
+.chessboard{display: grid;
+grid-template-columns:30px repeat(8,60px)30px;
+grid-template-rows:30px repeat(8,60px)30px;
+border: 3px solid black;}
+
+.label{display: flex;
+justify-content: center;
+align-items: center;
+font-weight: bold;
+font-family: Arial, sans-serif;
+font-size: 15px;
+color:black;
+background-color: gainsboro;}
+
+
+.box{width: 60px;
+height: 60px;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 11px;}
+
+/*color class*/
+.box-white{background-color: white;
+color:black;}
+
+.box-black{background-color: black;
+color: white;}
+
